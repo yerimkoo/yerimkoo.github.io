@@ -1,0 +1,173 @@
+{
+  "site": {
+    "name": "Yerim Koo",
+    "role": "Brand & Product Designer",
+    "email": "hello@example.com",
+    "instagram": "",
+    "behance": "https://www.behance.net/",
+    "linkedin": "",
+    "accent": "#d8432f",
+    "mode": "onepage"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "type": "hero",
+      "title": "Home",
+      "visible": true,
+      "data": {
+        "headline": "브랜드의 첫인상과\n화면의 마지막 디테일을\n디자인합니다.",
+        "sub": "서울에서 활동하는 브랜드·프로덕트 디자이너입니다."
+      }
+    },
+    {
+      "id": "work",
+      "type": "work",
+      "title": "Work",
+      "visible": true,
+      "data": {
+        "intro": ""
+      }
+    },
+    {
+      "id": "about",
+      "type": "about",
+      "title": "About",
+      "visible": true,
+      "data": {
+        "body": "아이덴티티부터 디지털 프로덕트까지, 브랜드가 사람을 만나는 모든 접점을 디자인합니다.\n\n- 2024 – 현재  OO 스튜디오, 시니어 디자이너\n- 2021 – 2024  XX 에이전시, 브랜드 디자이너\n- 2021  OO대학교 시각디자인과 졸업",
+        "image": "uploads/sample-portrait.svg"
+      }
+    },
+    {
+      "id": "capabilities",
+      "type": "skills",
+      "title": "Capabilities",
+      "visible": true,
+      "data": {
+        "groups": [
+          {
+            "name": "Design",
+            "items": [
+              "Brand Identity",
+              "UI/UX",
+              "Editorial",
+              "Motion"
+            ]
+          },
+          {
+            "name": "Tools",
+            "items": [
+              "Figma",
+              "Illustrator",
+              "Photoshop",
+              "After Effects",
+              "Framer"
+            ]
+          },
+          {
+            "name": "Clients",
+            "items": [
+              "OO Bank",
+              "XX Coffee",
+              "Seoul Jazz Festival"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "data": {
+        "body": "새 프로젝트, 협업, 커피챗 모두 환영합니다."
+      }
+    }
+  ],
+  "projects": [
+    {
+      "slug": "aurora-branding",
+      "title": "Aurora Hotel",
+      "category": "Branding",
+      "year": "2025",
+      "client": "Aurora Hotel & Resort",
+      "role": "Brand Identity, Packaging",
+      "summary": "부티크 호텔의 새로운 아이덴티티와 어메니티 패키지 디자인.",
+      "cover": "uploads/sample-aurora-cover.svg",
+      "gallery": [
+        {
+          "src": "uploads/sample-aurora-1.svg",
+          "caption": "로고 시스템"
+        },
+        {
+          "src": "uploads/sample-aurora-2.svg",
+          "caption": "어메니티 패키지"
+        },
+        {
+          "src": "uploads/sample-aurora-3.svg",
+          "caption": "사인 시스템"
+        }
+      ],
+      "body": "새벽빛이 바다 위로 번지는 순간을 모티프로, 차분하면서도 따뜻한 브랜드 톤을 만들었습니다.",
+      "links": {
+        "live": "",
+        "behance": ""
+      },
+      "visible": true
+    },
+    {
+      "slug": "pocket-app",
+      "title": "Pocket",
+      "category": "UI/UX",
+      "year": "2025",
+      "client": "Pocket Fintech",
+      "role": "Product Design",
+      "summary": "20대를 위한 소비 관리 앱의 온보딩과 대시보드 리디자인.",
+      "cover": "uploads/sample-fintech-cover.svg",
+      "gallery": [
+        {
+          "src": "uploads/sample-fintech-1.svg",
+          "caption": "온보딩 플로우"
+        },
+        {
+          "src": "uploads/sample-fintech-2.svg",
+          "caption": "대시보드"
+        }
+      ],
+      "body": "## 문제\n\n가입 후 7일 내 이탈률이 60%에 달했습니다.\n\n## 접근\n\n첫 화면에서 바로 '이번 달 남은 돈'을 보여주도록 정보 구조를 다시 짰습니다.\n\n## 결과\n\n7일 리텐션 +18%p",
+      "links": {
+        "live": "",
+        "behance": ""
+      },
+      "visible": true
+    },
+    {
+      "slug": "seoul-jazz-poster",
+      "title": "Seoul Jazz Festival",
+      "category": "Graphic",
+      "year": "2024",
+      "client": "Seoul Jazz Festival",
+      "role": "Poster, Key Visual",
+      "summary": "재즈 페스티벌 키 비주얼과 포스터 시리즈.",
+      "cover": "uploads/sample-poster-cover.svg",
+      "gallery": [
+        {
+          "src": "uploads/sample-poster-1.svg",
+          "caption": ""
+        },
+        {
+          "src": "uploads/sample-poster-2.svg",
+          "caption": ""
+        }
+      ],
+      "body": "즉흥연주의 리듬감을 타이포그래피의 리듬으로 옮겼습니다.",
+      "links": {
+        "live": "",
+        "behance": ""
+      },
+      "visible": true
+    }
+  ]
+}
