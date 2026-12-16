@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<rect width="1600" height="1200" fill="#1f2a44"/>
+<circle cx="1280" cy="260" r="180" fill="#e8b4a0" opacity=".12"/>
+<rect x="120" y="900" width="420" height="16" fill="#e8b4a0" opacity=".25"/>
+<text x="800" y="600" fill="#e8b4a0" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" text-anchor="middle" dominant-baseline="middle" letter-spacing="-4"><tspan x="800" dy="0">AURORA</tspan></text>
+</svg>
