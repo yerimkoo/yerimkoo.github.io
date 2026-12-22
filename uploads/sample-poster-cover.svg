@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
-<rect width="1600" height="1200" fill="#d8432f"/>
-<circle cx="1280" cy="260" r="180" fill="#f6efe2" opacity=".12"/>
-<rect x="120" y="900" width="420" height="16" fill="#f6efe2" opacity=".25"/>
-<text x="800" y="525" fill="#f6efe2" font-family="Helvetica, Arial, sans-serif" font-size="140" font-weight="700" text-anchor="middle" dominant-baseline="middle" letter-spacing="-4"><tspan x="800" dy="0">SEOUL</tspan><tspan x="800" dy="150">JAZZ</tspan></text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200"><rect width="1600" height="1200" fill="#d8432f"/><rect x="500" y="300" width="600" height="600" fill="#f6efe2" opacity=".9"/></svg>
