@@ -4,10 +4,10 @@
     "role": "",
     "email": "yerim.koo@gmail.com",
     "instagram": "",
-    "behance": "",
+    "behance": "https://www.behance.net/",
     "linkedin": "",
-    "accent": "#d8432f",
-    "mode": "onepage"
+    "accent": "#111111",
+    "mode": "multipage"
   },
   "pages": [
     {
@@ -16,8 +16,9 @@
       "title": "Home",
       "visible": true,
       "data": {
-        "headline": "브랜드의 첫인상과\n화면의 마지막 디테일을\n디자인합니다.",
-        "sub": "서울에서 활동하는 브랜드·프로덕트 디자이너입니다."
+        "sub": "서울에서 활동하는 브랜드·프로덕트 디자이너입니다.",
+        "video": "uploads/welcome.mp4",
+        "poster": "uploads/welcome.jpg"
       }
     },
     {
