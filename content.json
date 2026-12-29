@@ -7,8 +7,13 @@
     "behance": "",
     "linkedin": "",
     "handle": "yerimkoo",
-    "bio": "서울에서 활동하는 브랜드·프로덕트 디자이너입니다.",
-    "avatar": ""
+    "bio": "",
+    "avatar": "",
+    "categoryOrder": [
+      "모빌리티 디자인",
+      "북디자인",
+      "슈즈 디자인"
+    ]
   },
   "pages": [
     {
@@ -90,69 +95,71 @@
   ],
   "projects": [
     {
-      "slug": "aurora-hotel",
-      "title": "Aurora Hotel",
-      "category": "Branding",
+      "slug": "mobility-01",
+      "title": "Mobility 01",
+      "category": "모빌리티 디자인",
       "year": "2025",
-      "client": "Aurora Hotel & Resort",
-      "role": "Brand Identity, Packaging",
-      "summary": "부티크 호텔의 새로운 아이덴티티와 어메니티 패키지 디자인.",
+      "client": "",
+      "role": "",
+      "summary": "",
       "cover": "uploads/sample-aurora-cover.svg",
       "gallery": [
         {
           "src": "uploads/sample-aurora-1.svg",
-          "caption": "로고 시스템"
+          "caption": ""
         },
         {
           "src": "uploads/sample-aurora-2.svg",
-          "caption": "어메니티 패키지"
+          "caption": ""
         },
         {
           "src": "uploads/sample-aurora-3.svg",
-          "caption": "사인 시스템"
+          "caption": ""
         }
       ],
-      "body": "새벽빛이 바다 위로 번지는 순간을 모티프로, 차분하면서도 따뜻한 브랜드 톤을 만들었습니다.",
+      "body": "",
       "links": {
         "live": "",
         "behance": ""
       },
-      "visible": true
+      "visible": true,
+      "tags": []
     },
     {
-      "slug": "pocket-app",
-      "title": "Pocket",
-      "category": "UI/UX",
+      "slug": "book-01",
+      "title": "Book 01",
+      "category": "북디자인",
       "year": "2025",
-      "client": "Pocket Fintech",
-      "role": "Product Design",
-      "summary": "20대를 위한 소비 관리 앱의 온보딩과 대시보드 리디자인.",
+      "client": "",
+      "role": "",
+      "summary": "",
       "cover": "uploads/sample-fintech-cover.svg",
       "gallery": [
         {
           "src": "uploads/sample-fintech-1.svg",
-          "caption": "온보딩 플로우"
+          "caption": ""
         },
         {
           "src": "uploads/sample-fintech-2.svg",
-          "caption": "대시보드"
+          "caption": ""
         }
       ],
-      "body": "## 문제\n\n가입 후 7일 내 이탈률이 60%에 달했습니다.\n\n## 접근\n\n첫 화면에서 바로 '이번 달 남은 돈'을 보여주도록 정보 구조를 다시 짰습니다.\n\n## 결과\n\n7일 리텐션 +18%p",
+      "body": "",
       "links": {
         "live": "",
         "behance": ""
       },
-      "visible": true
+      "visible": true,
+      "tags": []
     },
     {
-      "slug": "seoul-jazz-poster",
-      "title": "Seoul Jazz Festival",
-      "category": "Graphic",
+      "slug": "shoes-01",
+      "title": "Shoes 01",
+      "category": "슈즈 디자인",
       "year": "2024",
-      "client": "Seoul Jazz Festival",
-      "role": "Poster, Key Visual",
-      "summary": "재즈 페스티벌 키 비주얼과 포스터 시리즈.",
+      "client": "",
+      "role": "",
+      "summary": "",
       "cover": "uploads/sample-poster-cover.svg",
       "gallery": [
         {
@@ -164,12 +171,13 @@
           "caption": ""
         }
       ],
-      "body": "즉흥연주의 리듬감을 타이포그래피의 리듬으로 옮겼습니다.",
+      "body": "",
       "links": {
         "live": "",
         "behance": ""
       },
-      "visible": true
+      "visible": true,
+      "tags": []
     }
   ]
 }
