@@ -10,9 +10,9 @@
     "bio": "",
     "avatar": "",
     "categoryOrder": [
-      "모빌리티 디자인",
-      "북디자인",
-      "슈즈 디자인"
+      "Mobility",
+      "Book",
+      "Shoes"
     ]
   },
   "pages": [
@@ -97,7 +97,7 @@
     {
       "slug": "mobility-01",
       "title": "Mobility 01",
-      "category": "모빌리티 디자인",
+      "category": "Mobility",
       "year": "2025",
       "client": "",
       "role": "",
@@ -128,7 +128,7 @@
     {
       "slug": "book-01",
       "title": "Book 01",
-      "category": "북디자인",
+      "category": "Book",
       "year": "2025",
       "client": "",
       "role": "",
@@ -155,7 +155,7 @@
     {
       "slug": "shoes-01",
       "title": "Shoes 01",
-      "category": "슈즈 디자인",
+      "category": "Shoes",
       "year": "2024",
       "client": "",
       "role": "",
